@@ -196,15 +196,6 @@ DOCUMIND-AI/
 - [ ] Cloud deployment.
 - [ ] Improved conversation memory across sessions.
 
-## 👨‍💻 Author
-
-**YOUR NAME**
-
-AI/ML & Generative AI Developer
-
-GitHub: https://github.com/YOUR_USERNAME
-
-LinkedIn: https://linkedin.com/in/YOUR_USERNAME
 
 ---
 
